@@ -1,0 +1,10 @@
+### tạo order
+POST  http://localhost:8080/restaurent/order/application/create-order-batch
+Content-Type: application/json
+
+### xem order
+GET http://localhost:8080/restaurent/order/application/get-order-list
+
+### xem toàn bộ condiment
+
+GET http://localhost:8080/restaurent/order/application/get-all-condiment
